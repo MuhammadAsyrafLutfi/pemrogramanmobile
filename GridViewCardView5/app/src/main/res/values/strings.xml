@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Sallary Apps</string>
+    <string name="title_profil">Profil Pegawai</string>
+    <string name="title_data_profil">Data Profil Pegawai</string>
+    <string name="hint_nama">Nama Pegawai</string>
+    <string name="hint_alamat">Alamat</string>
+    <string name="hint_umur">Umur</string>
+    <string name="label_jk">Jenis Kelamin</string>
+    <string name="jk_pria">Pria</string>
+    <string name="jk_wanita">Wanita</string>
+    <string name="label_agama">Agama</string>
+    <string name="btn_kirim">KIRIM</string>
+    <string-array name="agama">
+        <item>Islam</item>
+        <item>Kristen</item>
+        <item>Katolik</item>
+        <item>Hindu</item>
+        <item>Buddha</item>
+        <item>Konghucu</item>
+    </string-array>
+</resources>
